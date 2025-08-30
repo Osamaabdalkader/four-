@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسريع - منصة النشر الاجتماعي</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- شريط الرأس -->
+    <header>
+        <div class="header-content">
+            <h1>تسريع</h1>
+            <div class="header-actions">
+                <a href="auth.html" class="btn btn-outline">تسجيل الدخول</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- الصفحة الرئيسية (عرض المنشورات) -->
+    <main>
+        <div class="container">
+            <div class="hero-section">
+                <h2>مرحباً بك في منصة تسريع</h2>
+                <p>منصة للنشر الاجتماعي وتبادل الخدمات والمنتجات</p>
+                <a href="auth.html" class="btn btn-primary">ابدأ الآن</a>
+            </div>
+
+            <h2 class="section-title">أحدث المنشورات</h2>
+            <div id="posts-container" class="posts-grid">
+                <!-- المنشورات ستظهر هنا -->
+            </div>
+        </div>
+    </main>
+
+    <!-- شريط التذييل -->
+    <footer>
+        <div class="footer-content">
+            <p>© 2023 تسريع. جميع الحقوق محفوظة.</p>
+            <div class="footer-links">
+                <a href="auth.html">تسجيل الدخول</a>
+                <a href="#about">عن المنصة</a>
+                <a href="#contact">اتصل بنا</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Firebase SDK -->
+    <script type="module" src="app.js"></script>
+</body>
+</html>

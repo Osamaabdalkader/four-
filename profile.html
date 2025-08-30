@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حسابي - تسريع</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- شريط الرأس -->
+    <header>
+        <div class="header-content">
+            <a href="index.html" class="home-link">
+                <i class="fas fa-arrow-right"></i>
+                <span>العودة للرئيسية</span>
+            </a>
+            <h1>حسابي</h1>
+            <div class="header-actions">
+                <button id="logout-btn" class="btn btn-outline">تسجيل الخروج</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- صفحة الملف الشخصي -->
+    <main>
+        <div class="container">
+            <div class="profile-content">
+                <div class="profile-header">
+                    <div class="profile-avatar">
+                        <i class="fas fa-user"></i>
+                    </div>
+                    <h2 id="user-name">اسم المستخدم</h2>
+                </div>
+
+                <div class="profile-details">
+                    <h3>معلومات الحساب</h3>
+                    <div class="user-detail">
+                        <i class="fas fa-envelope"></i>
+                        <span id="user-email">البريد الإلكتروني</span>
+                    </div>
+                    <div class="user-detail">
+                        <i class="fas fa-phone"></i>
+                        <span id="user-phone">رقم الهاتف</span>
+                    </div>
+                    <div class="user-detail">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span id="user-address">العنوان</span>
+                    </div>
+                </div>
+
+                <div class="profile-actions">
+                    <a href="add-post.html" class="btn btn-primary">
+                        <i class="fas fa-plus"></i> إنشاء منشور جديد
+                    </a>
+                    <a href="messages.html" class="btn btn-outline">
+                        <i class="fas fa-envelope"></i> المراسلة
+                    </a>
+                    <a href="admin.html" class="btn btn-outline admin-only" style="display: none;">
+                        <i class="fas fa-cog"></i> لوحة الإدارة
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Firebase SDK -->
+    <script type="module" src="profile.js"></script>
+</body>
+</html>
